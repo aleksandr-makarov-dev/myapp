@@ -396,9 +396,13 @@ description: "Шесть наборов финской лексики с при�
 
 <!-- quizlet: 1239652159 test -->
 
+## Глаголы сет 1 {#verbs-set-1}
+
 <!-- quizlet: 1242232422 flashcards -->
 
 <!-- quizlet: 1242249133 test -->
+
+## Глаголы сет 2 {#verbs-set-2}
 
 <!-- quizlet: 1242233564 flashcards -->
 
