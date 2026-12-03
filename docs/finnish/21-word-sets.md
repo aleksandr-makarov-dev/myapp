@@ -108,7 +108,8 @@ description: "Наборы финской лексики с примерами �
 | kääntyä (1; -lle; mihin) | to turn (поворачивать) | Käänny seuraavasta risteyksestä vasemmalle. | Turn left at the next intersection. |
 | hypätä (4; mihin) | to jump (прыгать) | Hyppään seuraavaan bussiin, vaikka se on täynnä. | I get on the next bus even though it's full. |
 | kiivetä (4; -lle; mihin) | to climb (взбираться, карабкаться) | Lapsi kiipeää korkealle puiselle tuolille. | The child climbs onto a tall wooden chair. |
-| pudota (4; -lle; -lta/-ltä) | to fall, to drop (падать) | Uusi puhelimeni putosi märälle lattialle. | My new phone fell onto the wet floor. |
+| pudottaa (1; obj.) | to drop (ронять, выронить) | Pudotan puhelimeni vahingossa lattialle. | I accidentally drop my phone on the floor. |
+| kadottaa (1; obj.) | to lose (терять, утрачивать)	 | Kadotin lompakkoni eilen bussissa. | I lost my wallet on the bus yesterday. |
 | puhua (1; kanssa; part. (kieltä)) | to speak (говорить) | Puhun ystävällisen asiakaspalvelijan kanssa puhelimessa. | I'm talking on the phone with a friendly customer service representative. |
 | sanoa (1; obj.; että-lause) | to say (сказать) | Sanon uuden osoitteeni rauhallisesti. | I calmly give my new address. |
 | kertoa (1; -sta/-stä; -lle) | to tell (рассказывать) | Kerron hyvän uutisen parhaalle ystävälleni. | I tell my best friend the good news. |
