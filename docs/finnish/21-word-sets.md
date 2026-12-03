@@ -76,6 +76,7 @@ description: "Наборы финской лексики с примерами �
 | tulla (3; -sta/-stä; mihin) | to come (приходить, приезжать) | Tulen kotiin pitkän työpäivän jälkeen. | I'm coming home after a long workday. |
 | lähteä (1; -sta/-stä; -lle; mihin) | to leave, to depart (уходить, отправляться) | Lähden aamulla pienestä asunnostani töihin. | I'm leaving my small apartment for work in the morning. |
 | saapua (1; -lle; mihin) | to arrive (прибывать) | Bussi saapuu pian uudelle pysäkille. | The bus will arrive at the new stop soon. |
+| yrittää (1; + инфинитив) | to try, to attempt (пытаться, стараться) | Yritän oppia suomea joka päivä. | I'm trying to learn Finnish every day. |
 | palata (4; mihin) | to return (возвращаться) | Palaan illalla väsyneenä hiljaiseen kotiin. | In the evening, I return home tired, to a quiet place. |
 | käydä (2; -ssa/-ssä; -lla/-llä) | to visit, to go (посещать, бывать) | Käyn usein pienessä lähikaupassa töiden jälkeen. | I often stop by the small local shop after work. |
 | asua (1; -ssa/-ssä) | to live, to reside (жить, проживать) | Asun rauhallisella alueella vanhassa kerrostalossa. | I live in an old apartment building in a quiet neighbourhood. |
