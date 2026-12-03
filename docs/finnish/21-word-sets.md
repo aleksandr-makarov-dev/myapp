@@ -123,6 +123,8 @@ description: "Наборы финской лексики с примерами �
 
 <!-- quizlet: 1242649362 flashcards -->
 
+<!-- quizlet: 1242656906 test -->
+
 ### Набор 2 · 50 карточек {#verbs-2}
 
 | Слово | Перевод | Пример | Перевод примера |
@@ -180,6 +182,8 @@ description: "Наборы финской лексики с примерами �
 
 <!-- quizlet: 1242649923 flashcards -->
 
+<!-- quizlet: 1242657218 test -->
+
 ### Набор 3 · 50 карточек {#verbs-3}
 
 | Слово | Перевод | Пример | Перевод примера |
@@ -236,6 +240,8 @@ description: "Наборы финской лексики с примерами �
 | toimia (1; -lla/-llä; ei obj.) | to work, to function (работать, функционировать) | Vanha pesukone toimii edelleen hyvin. | The old washing machine still works well. |
 
 <!-- quizlet: 1242649922 flashcards -->
+
+<!-- quizlet: 1242657442 test -->
 
 ### Набор 4 · 53 карточки {#verbs-4}
 
@@ -296,6 +302,8 @@ description: "Наборы финской лексики с примерами �
 | edistää (1; obj.) | to promote, to advance (способствовать, содействовать) | Säännöllinen liikunta edistää hyvää terveyttä. | Regular exercise promotes good health. |
 
 <!-- quizlet: 1242649919 flashcards -->
+
+<!-- quizlet: 1242657637 test -->
 
 ## Прилагательные {#adjectives}
 
